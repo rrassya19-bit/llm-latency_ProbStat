@@ -1,0 +1,5 @@
+statistik,n_pasangan,estimasi,batas_bawah,batas_atas,memuat_acuan,acuan
+median selisih (Gemini - Groq),99,0.701107,0.540238,0.856391,False,0
+rata-rata selisih (Gemini - Groq),99,1.25196,0.940605,1.60081,False,0
+median rasio (Gemini / Groq),99,3.23639,2.71476,3.99574,False,1
+proporsi pasangan: Gemini lebih lambat,99,0.858586,0.787879,0.919192,False,0.5

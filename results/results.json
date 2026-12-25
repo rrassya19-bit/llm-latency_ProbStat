@@ -1,0 +1,1039 @@
+{
+  "ringkasan_data": {
+    "baris_total": 231,
+    "dikeluarkan_sesi_uji_atau_pilot": 14,
+    "dikeluarkan_pemanasan": 16,
+    "dikeluarkan_gagal": 1,
+    "gagal_per_layanan_dan_jenis": {
+      "gemini|ServerError": 1
+    },
+    "baris_valid": 200,
+    "valid_per_layanan": {
+      "gemini": 100,
+      "groq": 100
+    },
+    "valid_per_sesi_layanan": {
+      "sesi1|gemini": 25,
+      "sesi1|groq": 25,
+      "sesi2|gemini": 25,
+      "sesi2|groq": 25,
+      "sesi3|gemini": 25,
+      "sesi3|groq": 25,
+      "sesi4|gemini": 25,
+      "sesi4|groq": 25
+    },
+    "attempt_per_layanan": {
+      "gemini": 101,
+      "groq": 100
+    },
+    "model_id_dikembalikan": {
+      "gemini": [
+        "gemini-3.5-flash-lite"
+      ],
+      "groq": [
+        "qwen/qwen3.8-27b"
+      ]
+    },
+    "finish_reason": {
+      "gemini": {
+        "FinishReason.STOP": 100
+      },
+      "groq": {
+        "stop": 100
+      }
+    },
+    "sesi_dipakai": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "peringatan": [],
+  "seed": 301,
+  "B_utama": 10000,
+  "B_kepekaan": [
+    1000,
+    20000
+  ],
+  "total_s": {
+    "deskriptif": [
+      {
+        "layanan": "Gemini",
+        "n": 100,
+        "rata_rata": 2.548830268002348,
+        "sd": 2.15212334917638,
+        "min": 0.8277004999690689,
+        "q1": 1.161756650020834,
+        "median": 1.5361365499848034,
+        "q3": 3.2830396500212373,
+        "p90": 5.375750980019804,
+        "p95": 6.394896904969934,
+        "maks": 10.82490589999361,
+        "iqr": 2.1212830000004033,
+        "kemiringan": 1.9663820708265605
+      },
+      {
+        "layanan": "Groq",
+        "n": 100,
+        "rata_rata": 0.7286612109959242,
+        "sd": 0.45525070536111534,
+        "min": 0.34225940000033,
+        "q1": 0.4304447999893455,
+        "median": 0.5476957999781007,
+        "q3": 0.8895194249926135,
+        "p90": 1.3893942000053359,
+        "p95": 1.5729080949764465,
+        "maks": 2.731987799983472,
+        "iqr": 0.459074625003268,
+        "kemiringan": 2.207396975182713
+      }
+    ],
+    "selang": [
+      {
+        "layanan": "Gemini",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 1.5361365499848034,
+        "batas_bawah": 1.3568303000065498,
+        "batas_atas": 1.8683096000168007,
+        "lebar": 0.5114793000102509,
+        "se_bootstrap": 0.14726740346858969,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 1000,
+        "estimasi": 1.5361365499848034,
+        "batas_bawah": 1.3561966999986907,
+        "batas_atas": 1.8828759500174783,
+        "lebar": 0.5266792500187876,
+        "se_bootstrap": 0.14785517871356516,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 20000,
+        "estimasi": 1.5361365499848034,
+        "batas_bawah": 1.3568303000065498,
+        "batas_atas": 1.8828759500174783,
+        "lebar": 0.5260456500109285,
+        "se_bootstrap": 0.14854400141851148,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "median",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 1.5361365499848034,
+        "batas_bawah": 1.3568303000065498,
+        "batas_atas": 1.8683096000168007,
+        "lebar": 0.5114793000102509,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 6.394896904969934,
+        "batas_bawah": 5.314797598869189,
+        "batas_atas": 9.043141189988814,
+        "lebar": 3.728343591119625,
+        "se_bootstrap": 1.23488522326318,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 1000,
+        "estimasi": 6.394896904969934,
+        "batas_bawah": 5.328707169994593,
+        "batas_atas": 9.043141189988814,
+        "lebar": 3.714434019994221,
+        "se_bootstrap": 1.2133283789454907,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 20000,
+        "estimasi": 6.394896904969934,
+        "batas_bawah": 5.294945969994296,
+        "batas_atas": 9.043141189988814,
+        "lebar": 3.7481952199945185,
+        "se_bootstrap": 1.2304153612928785,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "p95",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 6.394896904969934,
+        "batas_bawah": 5.41392281502194,
+        "batas_atas": 10.683181100001091,
+        "lebar": 5.269258284979151,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "mean",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 2.548830268002348,
+        "batas_bawah": 2.1487295341298163,
+        "batas_atas": 2.975865548602516,
+        "lebar": 0.8271360144726998,
+        "se_bootstrap": 0.21208005519693915,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "mean",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 2.548830268002348,
+        "batas_bawah": 2.176054135251075,
+        "batas_atas": 3.0298042330811232,
+        "lebar": 0.8537500978300483,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "mean",
+        "metode": "selang t klasik",
+        "B": null,
+        "estimasi": 2.548830268002348,
+        "batas_bawah": 2.1218023048850068,
+        "batas_atas": 2.9758582311196893,
+        "lebar": 0.8540559262346825,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 0.5476957999781007,
+        "batas_bawah": 0.4706263999978546,
+        "batas_atas": 0.6649980000220239,
+        "lebar": 0.1943716000241693,
+        "se_bootstrap": 0.043478378247025266,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 1000,
+        "estimasi": 0.5476957999781007,
+        "batas_bawah": 0.4706263999978546,
+        "batas_atas": 0.6649980000220239,
+        "lebar": 0.1943716000241693,
+        "se_bootstrap": 0.042565139074679445,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 20000,
+        "estimasi": 0.5476957999781007,
+        "batas_bawah": 0.4706263999978546,
+        "batas_atas": 0.6649980000220239,
+        "lebar": 0.1943716000241693,
+        "se_bootstrap": 0.04292546157388922,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "median",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 0.5476957999781007,
+        "batas_bawah": 0.4706263999978546,
+        "batas_atas": 0.6649980000220239,
+        "lebar": 0.1943716000241693,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 1.5729080949764465,
+        "batas_bawah": 1.3643930399761302,
+        "batas_atas": 1.9669271699676736,
+        "lebar": 0.6025341299915434,
+        "se_bootstrap": 0.22567257304082822,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 1000,
+        "estimasi": 1.5729080949764465,
+        "batas_bawah": 1.3643930399761302,
+        "batas_atas": 1.9669271699676736,
+        "lebar": 0.6025341299915434,
+        "se_bootstrap": 0.22299801719680373,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 20000,
+        "estimasi": 1.5729080949764465,
+        "batas_bawah": 1.3646968949746223,
+        "batas_atas": 1.9669271699676736,
+        "lebar": 0.6022302749930513,
+        "se_bootstrap": 0.21941385335918553,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "p95",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 1.5729080949764465,
+        "batas_bawah": 1.408242000034079,
+        "batas_atas": 2.6253336000372656,
+        "lebar": 1.2170916000031866,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "mean",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 0.7286612109959242,
+        "batas_bawah": 0.6449991729695539,
+        "batas_atas": 0.8223839928989546,
+        "lebar": 0.1773848199294007,
+        "se_bootstrap": 0.045205679763812574,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "mean",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 0.7286612109959242,
+        "batas_bawah": 0.6522951814711571,
+        "batas_atas": 0.8294852668212367,
+        "lebar": 0.17719008535007963,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "mean",
+        "metode": "selang t klasik",
+        "B": null,
+        "estimasi": 0.7286612109959242,
+        "batas_bawah": 0.6383295943195432,
+        "batas_atas": 0.8189928276723052,
+        "lebar": 0.18066323335276202,
+        "se_bootstrap": null,
+        "catatan": ""
+      }
+    ],
+    "selisih": [
+      {
+        "statistik": "median",
+        "metode": "bootstrap persentil (Gemini - Groq)",
+        "B": 10000,
+        "selisih": 0.9884407500067027,
+        "batas_bawah": 0.7683106087664783,
+        "batas_atas": 1.3370292437775788,
+        "memuat_nol": false,
+        "nilai_p": null,
+        "db": null
+      },
+      {
+        "statistik": "p95",
+        "metode": "bootstrap persentil (Gemini - Groq)",
+        "B": 10000,
+        "selisih": 4.821988809993488,
+        "batas_bawah": 3.525084589948529,
+        "batas_atas": 7.593358689945303,
+        "memuat_nol": false,
+        "nilai_p": null,
+        "db": null
+      },
+      {
+        "statistik": "mean",
+        "metode": "bootstrap persentil (Gemini - Groq)",
+        "B": 10000,
+        "selisih": 1.820169057006424,
+        "batas_bawah": 1.3989758745032956,
+        "batas_atas": 2.271105568679079,
+        "memuat_nol": false,
+        "nilai_p": null,
+        "db": null
+      },
+      {
+        "statistik": "mean",
+        "metode": "Welch klasik (Gemini - Groq)",
+        "B": null,
+        "selisih": 1.820169057006424,
+        "batas_bawah": 1.3841337581186655,
+        "batas_atas": 2.2562043558941824,
+        "memuat_nol": false,
+        "nilai_p": 3.737417665054274e-13,
+        "db": 107.84226239396833
+      }
+    ],
+    "asumsi": [
+      {
+        "layanan": "Gemini",
+        "n": 100,
+        "shapiro_W": 0.7370782741514683,
+        "shapiro_p": 4.3224480542589766e-12,
+        "autokorelasi_lag1": 0.08532866900499352,
+        "ambang_kasar_1_96_per_akar_n": 0.196,
+        "n_token": 100,
+        "spearman_rho_token": 0.03726465779753392,
+        "spearman_p": 0.7128065890929246
+      },
+      {
+        "layanan": "Groq",
+        "n": 100,
+        "shapiro_W": 0.7471968577290304,
+        "shapiro_p": 7.899195539029138e-12,
+        "autokorelasi_lag1": 0.10452389467179252,
+        "ambang_kasar_1_96_per_akar_n": 0.196,
+        "n_token": 100,
+        "spearman_rho_token": 0.14034894983343013,
+        "spearman_p": 0.16369594918724553
+      }
+    ],
+    "per_sesi": [
+      {
+        "layanan": "Gemini",
+        "sesi": 1,
+        "mulai_WIB": "2026-12-23 12:03",
+        "n": 25,
+        "median": 1.1979120000032708,
+        "rata_rata": 1.220677004000172,
+        "sd": 0.27593879447054925,
+        "p95": 1.7529108799993987
+      },
+      {
+        "layanan": "Gemini",
+        "sesi": 2,
+        "mulai_WIB": "2026-12-23 16:40",
+        "n": 25,
+        "median": 1.8044998000259511,
+        "rata_rata": 2.6209633240033874,
+        "sd": 1.7924832792260468,
+        "p95": 5.772733559983315
+      },
+      {
+        "layanan": "Gemini",
+        "sesi": 3,
+        "mulai_WIB": "2026-12-23 22:26",
+        "n": 25,
+        "median": 2.1228618000168358,
+        "rata_rata": 3.945660884003155,
+        "sd": 3.1850417418096666,
+        "p95": 10.337909539998503
+      },
+      {
+        "layanan": "Gemini",
+        "sesi": 4,
+        "mulai_WIB": "2026-12-24 08:23",
+        "n": 25,
+        "median": 2.205978800018784,
+        "rata_rata": 2.408019860002678,
+        "sd": 1.3326166255364438,
+        "p95": 4.591579239990096
+      },
+      {
+        "layanan": "Groq",
+        "sesi": 1,
+        "mulai_WIB": "2026-12-23 12:03",
+        "n": 25,
+        "median": 0.4689448999997694,
+        "rata_rata": 0.6193201119999867,
+        "sd": 0.3614316675115667,
+        "p95": 1.3446262400015248
+      },
+      {
+        "layanan": "Groq",
+        "sesi": 2,
+        "mulai_WIB": "2026-12-23 16:40",
+        "n": 25,
+        "median": 0.7080304999835789,
+        "rata_rata": 0.7617487039929256,
+        "sd": 0.3580482583613062,
+        "p95": 1.3009401999763204
+      },
+      {
+        "layanan": "Groq",
+        "sesi": 3,
+        "mulai_WIB": "2026-12-23 22:26",
+        "n": 25,
+        "median": 0.6926968999905512,
+        "rata_rata": 0.8710182039951906,
+        "sd": 0.5462975820231332,
+        "p95": 1.5855185199994593
+      },
+      {
+        "layanan": "Groq",
+        "sesi": 4,
+        "mulai_WIB": "2026-12-24 08:22",
+        "n": 25,
+        "median": 0.448672299971804,
+        "rata_rata": 0.6625578239955939,
+        "sd": 0.5083221028289324,
+        "p95": 1.4414744000416249
+      }
+    ],
+    "berpasangan": [
+      {
+        "statistik": "median selisih (Gemini - Groq)",
+        "n_pasangan": 99,
+        "estimasi": 0.9569384999922477,
+        "batas_bawah": 0.7532729000668041,
+        "batas_atas": 1.3408722000312991,
+        "memuat_acuan": false,
+        "acuan": 0.0
+      },
+      {
+        "statistik": "rata-rata selisih (Gemini - Groq)",
+        "n_pasangan": 99,
+        "estimasi": 1.782098990915322,
+        "batas_bawah": 1.3765028074793981,
+        "batas_atas": 2.217971113919581,
+        "memuat_acuan": false,
+        "acuan": 0.0
+      },
+      {
+        "statistik": "median rasio (Gemini / Groq)",
+        "n_pasangan": 99,
+        "estimasi": 3.0209876607551336,
+        "batas_bawah": 2.4951173078018005,
+        "batas_atas": 3.595332370679384,
+        "memuat_acuan": false,
+        "acuan": 1.0
+      },
+      {
+        "statistik": "proporsi pasangan: Gemini lebih lambat",
+        "n_pasangan": 99,
+        "estimasi": 0.9191919191919192,
+        "batas_bawah": 0.8585858585858586,
+        "batas_atas": 0.9696969696969697,
+        "memuat_acuan": false,
+        "acuan": 0.5
+      }
+    ]
+  },
+  "ttft_s": {
+    "deskriptif": [
+      {
+        "layanan": "Gemini",
+        "n": 100,
+        "rata_rata": 1.8139877870032797,
+        "sd": 1.6502748038329254,
+        "min": 0.4462721000309102,
+        "q1": 0.81723127499572,
+        "median": 1.0907114000001457,
+        "q3": 2.2037208750261925,
+        "p90": 4.138479439989898,
+        "p95": 5.054468334969715,
+        "maks": 10.379187300044578,
+        "iqr": 1.3864896000304725,
+        "kemiringan": 2.306083149468006
+      },
+      {
+        "layanan": "Groq",
+        "n": 100,
+        "rata_rata": 0.5192955140004051,
+        "sd": 0.43401245199548844,
+        "min": 0.2045682999887503,
+        "q1": 0.24979799999709934,
+        "median": 0.3298846000107005,
+        "q3": 0.6116319249849766,
+        "p90": 1.2149566099920779,
+        "p95": 1.2983353300311136,
+        "maks": 2.3607189999893308,
+        "iqr": 0.3618339249878773,
+        "kemiringan": 2.279363300353671
+      }
+    ],
+    "selang": [
+      {
+        "layanan": "Gemini",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 1.0907114000001457,
+        "batas_bawah": 0.9720958000107204,
+        "batas_atas": 1.2566083387398972,
+        "lebar": 0.2845125387291768,
+        "se_bootstrap": 0.06660334073561189,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 1000,
+        "estimasi": 1.0907114000001457,
+        "batas_bawah": 0.9720737912608457,
+        "batas_atas": 1.3185352999716995,
+        "lebar": 0.3464615087108538,
+        "se_bootstrap": 0.07052121506799604,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 20000,
+        "estimasi": 1.0907114000001457,
+        "batas_bawah": 0.9720958000107204,
+        "batas_atas": 1.2565995499899143,
+        "lebar": 0.2845037499791939,
+        "se_bootstrap": 0.06496475397169416,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "median",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 1.0907114000001457,
+        "batas_bawah": 0.9720958000107204,
+        "batas_atas": 1.2569510999892373,
+        "lebar": 0.2848552999785169,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 5.054468334969715,
+        "batas_bawah": 4.100916414996027,
+        "batas_atas": 5.899145229993155,
+        "lebar": 1.7982288149971284,
+        "se_bootstrap": 0.5214240562188819,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 1000,
+        "estimasi": 5.054468334969715,
+        "batas_bawah": 4.130947869989904,
+        "batas_atas": 5.899145229993155,
+        "lebar": 1.768197360003251,
+        "se_bootstrap": 0.5375910684800561,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 20000,
+        "estimasi": 5.054468334969715,
+        "batas_bawah": 4.099547519997577,
+        "batas_atas": 5.899145229993155,
+        "lebar": 1.7995977099955782,
+        "se_bootstrap": 0.5233494035516048,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "p95",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 5.054468334969715,
+        "batas_bawah": 4.198364285160034,
+        "batas_atas": 6.049426299985498,
+        "lebar": 1.8510620148254642,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "mean",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 1.8139877870032797,
+        "batas_bawah": 1.5154475953777364,
+        "batas_atas": 2.1614281737762937,
+        "lebar": 0.6459805783985573,
+        "se_bootstrap": 0.1655310958214742,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "mean",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 1.8139877870032797,
+        "batas_bawah": 1.533056976373892,
+        "batas_atas": 2.205295350318731,
+        "lebar": 0.672238373944839,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Gemini",
+        "statistik": "mean",
+        "metode": "selang t klasik",
+        "B": null,
+        "estimasi": 1.8139877870032797,
+        "batas_bawah": 1.486537462961984,
+        "batas_atas": 2.1414381110445753,
+        "lebar": 0.6549006480825912,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 0.3298846000107005,
+        "batas_bawah": 0.2786904000095092,
+        "batas_atas": 0.3957850787384807,
+        "lebar": 0.1170946787289715,
+        "se_bootstrap": 0.031196599585605205,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 1000,
+        "estimasi": 0.3298846000107005,
+        "batas_bawah": 0.27822780000860803,
+        "batas_atas": 0.3976386999856913,
+        "lebar": 0.11941089997708326,
+        "se_bootstrap": 0.03222921861417039,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "median",
+        "metode": "bootstrap persentil",
+        "B": 20000,
+        "estimasi": 0.3298846000107005,
+        "batas_bawah": 0.2786904000095092,
+        "batas_atas": 0.39389699997263955,
+        "lebar": 0.11520659996313037,
+        "se_bootstrap": 0.031088730304231333,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "median",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 0.3298846000107005,
+        "batas_bawah": 0.27822780000860803,
+        "batas_atas": 0.39181934995576734,
+        "lebar": 0.11359154994715931,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 1.2983353300311136,
+        "batas_bawah": 1.0329031199828016,
+        "batas_atas": 1.7508487849787326,
+        "lebar": 0.717945664995931,
+        "se_bootstrap": 0.21497469699599028,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 1000,
+        "estimasi": 1.2983353300311136,
+        "batas_bawah": 1.0308929649821943,
+        "batas_atas": 1.7508487849787326,
+        "lebar": 0.7199558199965383,
+        "se_bootstrap": 0.22194415644344767,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "p95",
+        "metode": "bootstrap persentil",
+        "B": 20000,
+        "estimasi": 1.2983353300311136,
+        "batas_bawah": 1.0330435492351528,
+        "batas_atas": 1.7508487849787326,
+        "lebar": 0.7178052357435798,
+        "se_bootstrap": 0.2135252675267715,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "p95",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 1.2983353300311136,
+        "batas_bawah": 1.2148853949911425,
+        "batas_atas": 2.334781199984718,
+        "lebar": 1.1198958049935757,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "mean",
+        "metode": "bootstrap persentil",
+        "B": 10000,
+        "estimasi": 0.5192955140004051,
+        "batas_bawah": 0.4388208135248715,
+        "batas_atas": 0.6092468237243666,
+        "lebar": 0.17042601019949505,
+        "se_bootstrap": 0.04336577342999312,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "mean",
+        "metode": "bootstrap BCa",
+        "B": 10000,
+        "estimasi": 0.5192955140004051,
+        "batas_bawah": 0.4476424154807089,
+        "batas_atas": 0.6201325049166966,
+        "lebar": 0.1724900894359877,
+        "se_bootstrap": null,
+        "catatan": ""
+      },
+      {
+        "layanan": "Groq",
+        "statistik": "mean",
+        "metode": "selang t klasik",
+        "B": null,
+        "estimasi": 0.5192955140004051,
+        "batas_bawah": 0.4331780275588754,
+        "batas_atas": 0.6054130004419347,
+        "lebar": 0.17223497288305928,
+        "se_bootstrap": null,
+        "catatan": ""
+      }
+    ],
+    "selisih": [
+      {
+        "statistik": "median",
+        "metode": "bootstrap persentil (Gemini - Groq)",
+        "B": 10000,
+        "selisih": 0.7608267999894451,
+        "batas_bawah": 0.6267329612674074,
+        "batas_atas": 0.9106679912089016,
+        "memuat_nol": false,
+        "nilai_p": null,
+        "db": null
+      },
+      {
+        "statistik": "p95",
+        "metode": "bootstrap persentil (Gemini - Groq)",
+        "B": 10000,
+        "selisih": 3.7561330049386017,
+        "batas_bawah": 2.589815794985043,
+        "batas_atas": 4.637949579989072,
+        "memuat_nol": false,
+        "nilai_p": null,
+        "db": null
+      },
+      {
+        "statistik": "mean",
+        "metode": "bootstrap persentil (Gemini - Groq)",
+        "B": 10000,
+        "selisih": 1.2946922730028745,
+        "batas_bawah": 0.9838952018038181,
+        "batas_atas": 1.6437380403752833,
+        "memuat_nol": false,
+        "nilai_p": null,
+        "db": null
+      },
+      {
+        "statistik": "mean",
+        "metode": "Welch klasik (Gemini - Groq)",
+        "B": null,
+        "selisih": 1.2946922730028745,
+        "batas_bawah": 0.9566132055771144,
+        "batas_atas": 1.6327713404286346,
+        "memuat_nol": false,
+        "nilai_p": 1.0144387326522896e-11,
+        "db": 112.62963911335201
+      }
+    ],
+    "asumsi": [
+      {
+        "layanan": "Gemini",
+        "n": 100,
+        "shapiro_W": 0.7141686220727979,
+        "shapiro_p": 1.168260478006729e-12,
+        "autokorelasi_lag1": -0.13498540220765973,
+        "ambang_kasar_1_96_per_akar_n": 0.196,
+        "n_token": 100,
+        "spearman_rho_token": -0.04468033070870259,
+        "spearman_p": 0.6589187868736488
+      },
+      {
+        "layanan": "Groq",
+        "n": 100,
+        "shapiro_W": 0.7019460852508986,
+        "shapiro_p": 5.987685733725622e-13,
+        "autokorelasi_lag1": 0.06209179192726992,
+        "ambang_kasar_1_96_per_akar_n": 0.196,
+        "n_token": 100,
+        "spearman_rho_token": -0.0303884158873239,
+        "spearman_p": 0.7640757810262256
+      }
+    ],
+    "per_sesi": [
+      {
+        "layanan": "Gemini",
+        "sesi": 1,
+        "mulai_WIB": "2026-12-23 12:03",
+        "n": 25,
+        "median": 0.8861018999887165,
+        "rata_rata": 0.9160880120005459,
+        "sd": 0.21375030836456857,
+        "p95": 1.3615627399994983
+      },
+      {
+        "layanan": "Gemini",
+        "sesi": 2,
+        "mulai_WIB": "2026-12-23 16:40",
+        "n": 25,
+        "median": 1.1953669000067748,
+        "rata_rata": 2.0802655720035546,
+        "sd": 1.7244529407828744,
+        "p95": 5.036845599976368
+      },
+      {
+        "layanan": "Gemini",
+        "sesi": 3,
+        "mulai_WIB": "2026-12-23 22:26",
+        "n": 25,
+        "median": 1.1382096000015736,
+        "rata_rata": 2.2006907480047087,
+        "sd": 2.3046478636530487,
+        "p95": 5.992223859985824
+      },
+      {
+        "layanan": "Gemini",
+        "sesi": 4,
+        "mulai_WIB": "2026-12-24 08:23",
+        "n": 25,
+        "median": 1.6395732999662869,
+        "rata_rata": 2.05890681600431,
+        "sd": 1.3309001112328047,
+        "p95": 4.234141479968092
+      },
+      {
+        "layanan": "Groq",
+        "sesi": 1,
+        "mulai_WIB": "2026-12-23 12:03",
+        "n": 25,
+        "median": 0.2695207000069786,
+        "rata_rata": 0.43065084000234494,
+        "sd": 0.36149035278439307,
+        "p95": 1.1967842800077042
+      },
+      {
+        "layanan": "Groq",
+        "sesi": 2,
+        "mulai_WIB": "2026-12-23 16:40",
+        "n": 25,
+        "median": 0.4814510999713093,
+        "rata_rata": 0.5747705200035125,
+        "sd": 0.36057688276774064,
+        "p95": 1.2279320599976917
+      },
+      {
+        "layanan": "Groq",
+        "sesi": 3,
+        "mulai_WIB": "2026-12-23 22:26",
+        "n": 25,
+        "median": 0.4740158999920822,
+        "rata_rata": 0.6318651319947094,
+        "sd": 0.49104789330991777,
+        "p95": 1.3536714000045318
+      },
+      {
+        "layanan": "Groq",
+        "sesi": 4,
+        "mulai_WIB": "2026-12-24 08:22",
+        "n": 25,
+        "median": 0.2577790000359528,
+        "rata_rata": 0.43989556400105356,
+        "sd": 0.4940001464979396,
+        "p95": 1.2860630400362423
+      }
+    ],
+    "berpasangan": [
+      {
+        "statistik": "median selisih (Gemini - Groq)",
+        "n_pasangan": 99,
+        "estimasi": 0.7011072000022978,
+        "batas_bawah": 0.5402380999876186,
+        "batas_atas": 0.8563906000053976,
+        "memuat_acuan": false,
+        "acuan": 0.0
+      },
+      {
+        "statistik": "rata-rata selisih (Gemini - Groq)",
+        "n_pasangan": 99,
+        "estimasi": 1.2519638959622372,
+        "batas_bawah": 0.9406052894524233,
+        "batas_atas": 1.6008062632306421,
+        "memuat_acuan": false,
+        "acuan": 0.0
+      },
+      {
+        "statistik": "median rasio (Gemini / Groq)",
+        "n_pasangan": 99,
+        "estimasi": 3.236385860746887,
+        "batas_bawah": 2.7147601309179517,
+        "batas_atas": 3.995739724373517,
+        "memuat_acuan": false,
+        "acuan": 1.0
+      },
+      {
+        "statistik": "proporsi pasangan: Gemini lebih lambat",
+        "n_pasangan": 99,
+        "estimasi": 0.8585858585858586,
+        "batas_bawah": 0.7878787878787878,
+        "batas_atas": 0.9191919191919192,
+        "memuat_acuan": false,
+        "acuan": 0.5
+      }
+    ]
+  }
+}

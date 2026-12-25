@@ -1,0 +1,5 @@
+statistik,metode,B,selisih,batas_bawah,batas_atas,memuat_nol,nilai_p,db
+median,bootstrap persentil (Gemini - Groq),10000,0.988441,0.768311,1.33703,False,,
+p95,bootstrap persentil (Gemini - Groq),10000,4.82199,3.52508,7.59336,False,,
+mean,bootstrap persentil (Gemini - Groq),10000,1.82017,1.39898,2.27111,False,,
+mean,Welch klasik (Gemini - Groq),,1.82017,1.38413,2.2562,False,3.73742e-13,107.842

@@ -1,0 +1,13 @@
+kunci,nilai
+baris_total,231
+dikeluarkan_sesi_uji_atau_pilot,14
+dikeluarkan_pemanasan,16
+dikeluarkan_gagal,1
+gagal_per_layanan_dan_jenis,"{""gemini|ServerError"": 1}"
+baris_valid,200
+valid_per_layanan,"{""gemini"": 100, ""groq"": 100}"
+valid_per_sesi_layanan,"{""sesi1|gemini"": 25, ""sesi1|groq"": 25, ""sesi2|gemini"": 25, ""sesi2|groq"": 25, ""sesi3|gemini"": 25, ""sesi3|groq"": 25, ""sesi4|gemini"": 25, ""sesi4|groq"": 25}"
+attempt_per_layanan,"{""gemini"": 101, ""groq"": 100}"
+model_id_dikembalikan,"{""gemini"": [""gemini-3.5-flash-lite""], ""groq"": [""qwen/qwen3.8-27b""]}"
+finish_reason,"{""gemini"": {""FinishReason.STOP"": 100}, ""groq"": {""stop"": 100}}"
+sesi_dipakai,"[1, 2, 3, 4]"

@@ -1,0 +1,60 @@
+{
+  "session_id": 3,
+  "start_utc": "2026-12-23T15:25:53.194160+00:00",
+  "end_utc": "2026-12-23T15:36:25.128324+00:00",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "libraries": {
+    "google-genai": "3.12.0",
+    "groq": "1.7.0",
+    "python-dotenv": "1.2.1",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.8",
+    "PyYAML": "6.0.3"
+  },
+  "model_ids": {
+    "gemini": "gemini-3.5-flash-lite",
+    "groq": "qwen/qwen3.8-27b"
+  },
+  "config": {
+    "seed": 301,
+    "timezone": "Asia/Jakarta",
+    "prompt_id": "ci_definition_id_3_sentences",
+    "prompt": "Jelaskan secara singkat apa itu selang kepercayaan dalam statistika. Jawab dalam tepat 3 kalimat.",
+    "models": {
+      "gemini": "gemini-3.5-flash-lite",
+      "groq": "qwen/qwen3.8-27b"
+    },
+    "thinking_level": "MINIMAL",
+    "reasoning_effort": "none",
+    "max_output_tokens": 512,
+    "timeout_s": 60,
+    "streaming": true,
+    "sleep_min_s": 8,
+    "sleep_max_s": 12,
+    "valid_target_per_session": 25,
+    "max_attempts_per_service": 32,
+    "warmup_calls_per_service": 2,
+    "pilot_trials_per_service": 5,
+    "session_failure_fraction_stop": 0.3
+  },
+  "timezone": "Asia/Jakarta",
+  "execution_environment": "Local Windows PC (user-run)",
+  "vpn": "no",
+  "network_note": "Wi-Fi rumah, Yogyakarta",
+  "valid_non_warmup": {
+    "gemini": 25,
+    "groq": 25
+  },
+  "failed_non_warmup": {
+    "gemini": 0,
+    "groq": 0
+  },
+  "attempts_non_warmup": {
+    "gemini": 25,
+    "groq": 25
+  },
+  "stop_reason": "target reached or maximum non-warm-up attempts reached for both services"
+}

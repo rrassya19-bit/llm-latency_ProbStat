@@ -1,0 +1,19 @@
+seed: 301
+timezone: Asia/Jakarta
+prompt_id: ci_definition_id_3_sentences
+prompt: "Jelaskan secara singkat apa itu selang kepercayaan dalam statistika. Jawab dalam tepat 3 kalimat."
+models:
+  gemini: gemini-3.5-flash-lite
+  groq: qwen/qwen3.8-27b
+thinking_level: MINIMAL
+reasoning_effort: none
+max_output_tokens: 512
+timeout_s: 60
+streaming: true
+sleep_min_s: 8
+sleep_max_s: 12
+valid_target_per_session: 25
+max_attempts_per_service: 32
+warmup_calls_per_service: 2
+pilot_trials_per_service: 5
+session_failure_fraction_stop: 0.30
